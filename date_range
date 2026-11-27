@@ -1,0 +1,1 @@
+return Array.from({ length: 11 }, (_, i) => new Date(Date.UTC(...value.split('-').reverse().map((v, idx) => idx === 1 ? v - 1 : +v)) + (i - 5) * 864e5).toLocaleDateString('en-US', { timeZone: 'UTC', month: '2-digit', day: '2-digit', year: 'numeric' }));
